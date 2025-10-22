@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manipulate</title>
+    <style>
+        body{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        div{
+            display: flex;
+            flex-direction: column;
+            width: 20vw;
+        }
+
+        #Message-body{
+            height: 20vh;
+
+        }
+    </style>
+</head>
+<body>
+
+    <div>
+
+        <label for="sender">From:</label>
+        <input type="text" name="sender" id="sender">
+        <label for="receiver">To:</label>
+        <input type="text" name="receiver" id="receiver"><br>
+        <input type="text" name="Message-body" id="Message-body" placeholder="Body">
+
+        <button onAction = SendMessage(this)>Send</button>
+        
+    </div>
+    
+
+
+    <script>
+        
+    </script>
+</body>
+</html>

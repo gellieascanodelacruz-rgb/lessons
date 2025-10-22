@@ -1,0 +1,23 @@
+1st run 
+Louise
+• create txt file named info(may mga pangalan to pre mga Taylor swift, djerco Ganon)
+• Display the file 
+3rd run
+*Add new artist sa info.txt
+4th run
+• Display ulit
+5th run 
+• Eto ata yung nag delete or nag palit ng data sa specific index 
+6th run 
+• nag display ata ulit
+7th run 
+• Diko sure kung eto yung delete or edit sa specific index eh pero Isa don
+8th run 
+•add another data 
+9th run
+• Delete info.txt
+10th run 
+• delete folder
+Yan pre aralin mona pinag kakatiwala ko sayo buhay koaj
+Papa Ryan
+Mami Botonutf-8
